@@ -1,0 +1,9 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Jupyter internals
+.ipynb_checkpoints/
+
+# Generated exports
+notebook.tex
